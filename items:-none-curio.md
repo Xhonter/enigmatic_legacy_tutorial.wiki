@@ -11,7 +11,7 @@ uncommonly found in end citys.
 
 potion of recall: 
 
-can be drank to tp you to world spawn or your spawnpoint if you have one
+can be drank to teleport you to world spawn or your spawnpoint if you have one
 
 rarely found in end citys
 
